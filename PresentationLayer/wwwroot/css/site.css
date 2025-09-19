@@ -1,0 +1,54 @@
+@import "components/user-friendly-error.css";
+@import "components/post.css";
+@import "shared/buttons.css";
+@import "shared/default.css";
+@import "components/index.css";
+@import "components/registration.css";
+@import "components/login.css";
+@import "components/create_post.css";
+@import "components/profile.css"
+
+html{
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10000;
+}
+
+body {
+    margin-bottom: 60px;
+    background-color: var(--layout-background);
+}
+body > .container main{
+    padding: 1rem 4rem;
+}
+body > .container {
+}
+.form-control:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #ffa16196 !important;
+    border-color: #ffa16196;
+}
+
+
+@media (max-width: 900px) {
+    body > .container main {
+        padding: 1rem 0rem;
+    }
+}
